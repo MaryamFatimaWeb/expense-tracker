@@ -1,4 +1,4 @@
-# 💰 Expense Tracker
+# 💰 Expense Tracker (Feb 2026 – Mar 2026)
 
 A Full Stack Expense Tracker application built using the MERN Stack. This application allows users to manage their daily expenses with a simple and responsive interface.
 
